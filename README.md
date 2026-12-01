@@ -25,13 +25,15 @@ The CheapShark API provides current Steam deals and historical lowest prices rec
 - GitHub
 
 ## How to run it
-1. Download steam_games.csv and upload it to your Google Drive.
-2. Open steam_smart_shopper.ipynb in Google Colab.
+1. [Open Steam Smart Shopper in Google Colab](https://colab.research.google.com/github/laurencushing/steam-smart-shopper/blob/main/steam_smart_shopper.ipynb).
+2. Sign into Google if prompted.
 3. Select Runtime > Run all.
-4. Allow Google Drive access when prompted.
+4. The dataset automatically loads from GitHub.
 5. Choose an option from the interactive menu.
 6. Enter your budget and genre when requested.
 7. Select option 4 to exit.
+
+No dataset download, Google Drive access, or API key is required.
 
 ## Example output
 Welcome to Steam Smart Shopper!
